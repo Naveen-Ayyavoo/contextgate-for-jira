@@ -1,0 +1,20 @@
+﻿# Dependencies & Forge local runtime artifacts
+node_modules/
+.forge/
+coverage/
+*.log
+
+# Environment files, credentials, keys & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*token*.txt
+
+# Generated archives & OS/editor files
+*.zip
+.DS_Store
+Thumbs.db
